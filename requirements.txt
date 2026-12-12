@@ -1,4 +1,4 @@
-watchdog==6.0.0
-PyGithub==2.10.0
-google-genai==2.22.0
-python-dotenv==1.2.1
+watchdog==7.1.1
+PyGithub==2.11.0
+google-genai==3.8.0
+python-dotenv==1.2.4
